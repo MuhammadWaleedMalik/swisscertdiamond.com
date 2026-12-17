@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           style={{ fontFamily: "'Lato', sans-serif" }}
         >
           <h2 style={{ fontFamily: "'Playfair Display', serif" }}>1. Data Controller</h2>
-          <p>Swiss Cert Diamond AG<br />Scheitergasse 12<br />8001 Zürich, Switzerland<br />swisscertdiamond@info.com</p>
+          <p>Swiss Cert Diamond AG<br />Scheitergasse 12<br />8001 Zürich, Switzerland<br />contact@swisscertdiamond.invalid</p>
 
           <h2 style={{ fontFamily: "'Playfair Display', serif" }}>2. Data We Collect</h2>
           <p>We collect data you provide directly (name, email, phone, messages via contact form, newsletter subscriptions) and data collected automatically (analytics, cookies).</p>
@@ -44,13 +44,13 @@ export default function PrivacyPage() {
           <p>We do not sell your personal data. We may share data with trusted service providers (e.g. email platforms, payment processors) strictly for operational purposes.</p>
 
           <h2 style={{ fontFamily: "'Playfair Display', serif" }}>6. Your Rights</h2>
-          <p>You have the right to access, correct, delete, or restrict the processing of your personal data. Contact us at swisscertdiamond@info.com to exercise your rights.</p>
+          <p>You have the right to access, correct, delete, or restrict the processing of your personal data. Contact us at contact@swisscertdiamond.invalid to exercise your rights.</p>
 
           <h2 style={{ fontFamily: "'Playfair Display', serif" }}>7. Cookies</h2>
           <p>We use cookies to ensure the basic functionality of our website and to analyze site usage. You may disable cookies in your browser settings.</p>
 
           <h2 style={{ fontFamily: "'Playfair Display', serif" }}>8. Contact</h2>
-          <p>For any privacy-related questions, please contact: swisscertdiamond@info.com</p>
+          <p>For any privacy-related questions, please contact: contact@swisscertdiamond.invalid</p>
 
           <p className="text-gray-400 text-xs mt-8">Last updated: January 2025</p>
         </div>

@@ -83,12 +83,12 @@ export default function Footer() {
                 <span>🇨🇭 12345678<br />(Call or WhatsApp)</span>
               </a>
               <a
-                href="mailto:swisscertdiamond@info.com"
+                href="mailto:contact@swisscertdiamond.invalid"
                 className="flex items-center gap-2 text-gray-300 hover:text-white transition-colors text-[12.5px]"
                 style={{ fontFamily: "'Lato', sans-serif" }}
               >
                 <FiMail size={14} />
-                swisscertdiamond@info.com
+                contact@swisscertdiamond.invalid
               </a>
               <div
                 className="flex items-start gap-2 text-gray-300 text-[12.5px]"

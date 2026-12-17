@@ -48,8 +48,8 @@ export default function CountriesPage() {
             style={{ fontFamily: "'Lato', sans-serif" }}
           >
             Contact us at{" "}
-            <a href="mailto:swisscertdiamond@info.com" className="text-green-600 underline">
-              swisscertdiamond@info.com
+            <a href="mailto:contact@swisscertdiamond.invalid" className="text-green-600 underline">
+              contact@swisscertdiamond.invalid
             </a>{" "}
             for shipping rates and details for your country.
           </p>

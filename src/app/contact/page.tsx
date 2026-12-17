@@ -72,10 +72,10 @@ export default function ContactPage() {
                   <div>
                     <p className="font-semibold text-gray-900">Email</p>
                     <a
-                      href="mailto:swisscertdiamond@info.com"
+                      href="mailto:contact@swisscertdiamond.invalid"
                       className="hover:text-green-600 transition-colors"
                     >
-                      swisscertdiamond@info.com
+                      contact@swisscertdiamond.invalid
                     </a>
                   </div>
                 </div>

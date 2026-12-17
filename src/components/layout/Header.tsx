@@ -142,11 +142,11 @@ export default function Header() {
             </a>
             <span className="text-gray-600 text-xs">(Call or WhatsApp)</span>
             <a
-              href="mailto:swisscertdiamond@info.com"
+              href="mailto:contact@swisscertdiamond.invalid"
               className="flex items-center gap-1.5 hover:text-white transition-colors"
             >
               <FiMail size={13} />
-              <span>swisscertdiamond@info.com</span>
+              <span>contact@swisscertdiamond.invalid</span>
             </a>
           </div>
           {/* Login/Signup links in top bar */}
