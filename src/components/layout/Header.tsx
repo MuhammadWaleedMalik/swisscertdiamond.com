@@ -138,7 +138,7 @@ export default function Header() {
               className="flex items-center gap-1.5 hover:text-white transition-colors"
             >
               <FiPhone size={13} />
-              <span>🇨🇭 +41 76 360 88 88</span>
+              <span>🇨🇭 12345678</span>
             </a>
             <span className="text-gray-600 text-xs">(Call or WhatsApp)</span>
             <a
@@ -465,10 +465,10 @@ export default function Header() {
                   className="flex items-center gap-2 text-[13px] text-gray-700 font-semibold"
                 >
                   <FiPhone size={15} />
-                  🇨🇭 +41 76 360 88 88
+                  🇨🇭 12345678
                 </a>
                 <a
-                  href="https://wa.me/+41763608888"
+                  href="https://wa.me/12345678"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-[13px] text-green-700 font-semibold"

@@ -440,7 +440,7 @@ export default function AdminDashboard() {
                       value={settings.contactEmail}
                       onChange={(e) => setSettings({ ...settings, contactEmail: e.target.value })}
                       className="block w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-green-600 focus:border-transparent text-sm bg-gray-50/50"
-                      placeholder="info@swisscertdiamond.ch"
+                      placeholder="contact@swisscertdiamond.invalid"
                     />
                   </div>
                 </div>
@@ -457,7 +457,7 @@ export default function AdminDashboard() {
                       value={settings.contactPhone}
                       onChange={(e) => setSettings({ ...settings, contactPhone: e.target.value })}
                       className="block w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-green-600 focus:border-transparent text-sm bg-gray-50/50"
-                      placeholder="+41 76 360 88 88"
+                      placeholder="12345678"
                     />
                   </div>
                 </div>

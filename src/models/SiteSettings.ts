@@ -9,8 +9,8 @@ export interface ISiteSettings extends Document {
 
 const SiteSettingsSchema = new Schema<ISiteSettings>(
   {
-    contactEmail: { type: String, default: 'info@swisscertdiamond.ch' },
-    contactPhone: { type: String, default: '+41 76 360 88 88' },
+    contactEmail: { type: String, default: 'contact@swisscertdiamond.invalid' },
+    contactPhone: { type: String, default: '12345678' },
     address: { type: String, default: 'Switzerland' },
   },
   { timestamps: true }

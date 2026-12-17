@@ -523,10 +523,10 @@ export default function HomePage() {
               href="tel:12345678"
               className="btn-outline inline-block"
             >
-              🇨🇭 +41 76 360 88 88
+              🇨🇭 12345678
             </a>
             <a
-              href="https://wa.me/+41763608888"
+              href="https://wa.me/12345678"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline inline-block"

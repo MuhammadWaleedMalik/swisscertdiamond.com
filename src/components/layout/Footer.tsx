@@ -149,7 +149,7 @@ export default function Footer() {
                 <FaTiktok size={13} />
               </a>
               <a
-                href="https://wa.me/+41763608888"
+                href="https://wa.me/12345678"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"

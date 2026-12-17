@@ -39,7 +39,7 @@ export default function RootLayout({
           <ToastContainer />
           {/* WhatsApp Floating Button */}
           <a
-            href="https://wa.me/+41763608888"
+            href="https://wa.me/12345678"
             target="_blank"
             rel="noopener noreferrer"
             className="whatsapp-btn"
