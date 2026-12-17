@@ -17,10 +17,10 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Please login as a user to checkout.' }, { status: 401 });
     }
 
-    const { package: pkg, cardName, cardNumber, expiry, cvv } = await request.json();
+    const { package: pkg } = await request.json();
 
-    if (!pkg || !cardName || !cardNumber || !expiry || !cvv) {
-      return NextResponse.json({ error: 'All card details are required.' }, { status: 400 });
+    if (typeof pkg !== "string" || !pkg) {
+      return NextResponse.json({ error: "Choose a valid package" }, { status: 400 });
     }
 
     if (!['basic', 'standard', 'premium'].includes(pkg)) {
@@ -28,18 +28,16 @@ export async function POST(request: NextRequest) {
     }
 
     // Only store last 4 digits
-    const cardLast4 = cardNumber.replace(/\s/g, '').slice(-4);
+    
 
     await connectDB();
 
     const order = await Order.create({
       userId: payload.id,
       package: pkg,
-      cardName,
-      cardLast4,
-      amount: PACKAGE_PRICES[pkg],
+      amount: 0,
       currency: 'CHF',
-      status: 'active',
+      status: 'active'
     });
 
     // Update user's package

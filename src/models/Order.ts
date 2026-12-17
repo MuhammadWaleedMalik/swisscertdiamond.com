@@ -15,8 +15,8 @@ const OrderSchema = new Schema<IOrder>(
   {
     userId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
     package: { type: String, enum: ['basic', 'standard', 'premium'], required: true },
-    cardName: { type: String, required: true },
-    cardLast4: { type: String, required: true, maxlength: 4 },
+    cardName: { type: String, select: false },
+    cardLast4: { type: String, maxlength: 4, select: false },
     amount: { type: Number, required: true },
     currency: { type: String, default: 'CHF' },
     status: { type: String, enum: ['pending', 'active', 'cancelled'], default: 'active' },
