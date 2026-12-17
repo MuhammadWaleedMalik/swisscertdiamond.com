@@ -20,7 +20,7 @@ export default function TermsPage() {
           <p>We offer secure, insured worldwide shipping. Please review our return policy for bespoke items...</p>
           
           <div className="mt-12 p-6 bg-gray-50 rounded-lg">
-            <p>If you have any questions regarding these terms, please contact us at <a href="mailto:info@swisscertdiamond.ch" className="text-green-700 underline">info@swisscertdiamond.ch</a>.</p>
+            <p>If you have any questions regarding these terms, please contact us at <a href="mailto:swisscertdiamond@info.com" className="text-green-700 underline">swisscertdiamond@info.com</a>.</p>
           </div>
         </article>
       </div>

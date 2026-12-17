@@ -520,7 +520,7 @@ export default function HomePage() {
               Book Appointment
             </Link>
             <a
-              href="tel:+41763608888"
+              href="tel:12345678"
               className="btn-outline inline-block"
             >
               🇨🇭 +41 76 360 88 88

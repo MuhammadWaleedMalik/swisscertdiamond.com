@@ -48,8 +48,8 @@ export default function ContactPage() {
                   <FiPhone className="text-green-600 mt-1 flex-shrink-0" size={16} />
                   <div>
                     <p className="font-semibold text-gray-900">Phone / WhatsApp</p>
-                    <a href="tel:+41763608888" className="hover:text-green-600 transition-colors">
-                      🇨🇭 +41 76 360 88 88
+                    <a href="tel:12345678" className="hover:text-green-600 transition-colors">
+                      🇨🇭 12345678
                     </a>
                   </div>
                 </div>
@@ -72,10 +72,10 @@ export default function ContactPage() {
                   <div>
                     <p className="font-semibold text-gray-900">Email</p>
                     <a
-                      href="mailto:info@swisscertdiamond.ch"
+                      href="mailto:swisscertdiamond@info.com"
                       className="hover:text-green-600 transition-colors"
                     >
-                      info@swisscertdiamond.ch
+                      swisscertdiamond@info.com
                     </a>
                   </div>
                 </div>

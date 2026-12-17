@@ -75,20 +75,20 @@ export default function Footer() {
 
             <div className="flex flex-col gap-3">
               <a
-                href="tel:+41763608888"
+                href="tel:12345678"
                 className="flex items-start gap-2 text-gray-300 hover:text-white transition-colors text-[12.5px]"
                 style={{ fontFamily: "'Lato', sans-serif" }}
               >
                 <FiPhone size={14} className="mt-0.5 flex-shrink-0" />
-                <span>🇨🇭 +41 76 360 88 88<br />(Call or WhatsApp)</span>
+                <span>🇨🇭 12345678<br />(Call or WhatsApp)</span>
               </a>
               <a
-                href="mailto:info@swisscertdiamond.ch"
+                href="mailto:swisscertdiamond@info.com"
                 className="flex items-center gap-2 text-gray-300 hover:text-white transition-colors text-[12.5px]"
                 style={{ fontFamily: "'Lato', sans-serif" }}
               >
                 <FiMail size={14} />
-                info@swisscertdiamond.ch
+                swisscertdiamond@info.com
               </a>
               <div
                 className="flex items-start gap-2 text-gray-300 text-[12.5px]"

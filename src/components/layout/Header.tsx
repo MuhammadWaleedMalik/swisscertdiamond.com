@@ -134,7 +134,7 @@ export default function Header() {
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-5">
             <a
-              href="tel:+41763608888"
+              href="tel:12345678"
               className="flex items-center gap-1.5 hover:text-white transition-colors"
             >
               <FiPhone size={13} />
@@ -142,11 +142,11 @@ export default function Header() {
             </a>
             <span className="text-gray-600 text-xs">(Call or WhatsApp)</span>
             <a
-              href="mailto:info@swisscertdiamond.ch"
+              href="mailto:swisscertdiamond@info.com"
               className="flex items-center gap-1.5 hover:text-white transition-colors"
             >
               <FiMail size={13} />
-              <span>info@swisscertdiamond.ch</span>
+              <span>swisscertdiamond@info.com</span>
             </a>
           </div>
           {/* Login/Signup links in top bar */}
@@ -461,7 +461,7 @@ export default function Header() {
 
                 {/* Mobile contact */}
                 <a
-                  href="tel:+41763608888"
+                  href="tel:12345678"
                   className="flex items-center gap-2 text-[13px] text-gray-700 font-semibold"
                 >
                   <FiPhone size={15} />

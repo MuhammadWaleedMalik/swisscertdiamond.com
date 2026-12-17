@@ -6,7 +6,9 @@ import { AuthProvider } from "@/context/AuthContext";
 import ToastContainer from "@/components/ui/ToastContainer";
 
 export const metadata: Metadata = {
-  title: "Swiss Cert Diamond – Certified Lab Grown Diamond Jewelry",
+  icons: {"icon":"/swisscertdiamond.png"},
+
+  title: "swisscertdiamond",
   description:
     "Swiss Cert Diamond – Certified Lab Grown Diamonds. 100% real diamonds with IGI & GIA certificates. Up to 80% cheaper than mined diamonds. Sustainable, ethical, Swiss Made fine jewelry.",
   keywords:
